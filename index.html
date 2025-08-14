@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-dark">
+
+  <div class="container mt-3 d-flex justify-content-end bg-dark">
+
+    <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#myModal">
+      login
+    </button>
+  </div>
+
+  <!-- The Modal -->
+  <div class="modal" id="myModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <h4 class="modal-title">FORM</h4>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+
+        <!-- Modal body -->
+        <div class="modal-body" id="user-model">
+          <label>NAME</label><br>
+          <input type="text" id="name" placeholder="Enter Your Name" style="border:0px ;"><br><br>
+          <span class="text-danger" id="name-valid"></span><br>
+          <label>AGE</label><br>
+          <input type="number" id="age" placeholder="Enter Your Age" style="border:0px ;"><br><br>
+          <span class="text-danger" id="age-valid"></span><br>
+          <label>EMAIL</label><br>
+          <input type="text" id="email" placeholder="Enter Your Email" style="border:0px ;"><br><br>
+          <span class="text-danger" id="email-valid"></span><br>
+          <label>PHONE</label><br>
+          <input type="text" id="phone" placeholder="Enter Your Phone" style="border:0px ;"><br><br>
+          <span class="text-danger" id="phone-valid"></span><br>
+
+        </div>
+
+        <!-- Modal footer -->
+        <div class="modal-footer">
+          <button type="submit" onclick="submit(event)" class="btn btn-danger">submit</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+  <section class="crud">
+
+  <div class="d-flex  justify-content-center align-content-center ">
+
+    
+  <table class="table-bordered border-warning border-10 text-center">
+
+    <thead style="background-color: red; color: black; ">
+      <th style="padding:30px;">S.NO</th>
+      <th style="padding:30px;">NAME</th>
+      <th style="padding:30px;">AGE</th>
+      <th style="padding:30px;">EMAIL</th>
+      <th style="padding:30px;">PHONE</th>
+      <th style="padding:30px;">UPDATE</th>
+      <th style="padding:30px;">REMOVE</th>
+      
+    </thead>
+    <tbody style="background-color: black; color: white;" id="gettable">
+
+    </tbody>
+
+  </table>
+  </div>
+  </section>
+  <script src="./script.js"></script>
+</body>
+
+</html>
